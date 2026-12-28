@@ -1,0 +1,57 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/bricolage-grotesque/wght.css';
+@import '@fontsource-variable/instrument-sans/wght.css';
+
+@theme {
+  --font-sans: 'Instrument Sans Variable', system-ui, sans-serif;
+  --font-display: 'Bricolage Grotesque Variable', 'Instrument Sans Variable', sans-serif;
+
+  --color-ink: #10204a;
+  --color-muted: #51608a;
+  --color-brand: #2447f0;
+  --color-brand-dark: #1935c4;
+  --color-brand-soft: #e4eaff;
+  --color-sun: #ffc22e;
+  --color-sky: #bfe0ff;
+  --color-paper: #f2f5fb;
+  --color-line: #d3dced;
+  --color-ok: #0d7a53;
+  --color-ok-soft: #dcf5ea;
+  --color-stop: #c4163a;
+  --color-stop-soft: #fde4e9;
+  --color-warn: #8a5a00;
+  --color-warn-soft: #fff1cc;
+}
+
+@layer base {
+  body {
+    @apply bg-paper font-sans text-ink antialiased;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-display font-bold tracking-[-0.01em] text-balance;
+  }
+
+  button:not(:disabled),
+  summary {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-sun);
+    outline-offset: 2px;
+    box-shadow: 0 0 0 2px var(--color-ink);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
