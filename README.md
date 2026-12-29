@@ -158,3 +158,4 @@ Scénario de bout en bout, avec l'API et l'interface lancées :
 | H5 | Un organisateur peut-il réserver ? | Non, il utilise un compte participant. |
 | H6 | Quand peut-on scanner ? | À tout moment, pour pouvoir tester avant le jour J. |
 | H7 | Peut-on supprimer un événement ? | Oui, tant qu'aucun billet n'est réservé. |
+

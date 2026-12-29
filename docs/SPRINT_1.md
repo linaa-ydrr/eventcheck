@@ -1,32 +1,27 @@
 # Sprint 1 (semaines 1 et 2)
 
-> Modèle à remplir par l'équipe avec ce qui s'est réellement passé. Supprimez les lignes entre crochets.
-
 ## Objectif du sprint
 
-[Une ou deux phrases]
+Concevoir EventCheck avant de coder, avec les diagrammes UML.
 
 ## Tâches réalisées
 
-| Membre | Ticket du Kanban | Pull Request | Résultat |
-| --- | --- | --- | --- |
-| [MEMBRE 1] | | | |
-| [MEMBRE 2] | | | |
-| [MEMBRE 3] | | | |
+| Membre | Tâche | Résultat |
+| --- | --- | --- |
+| Lina Iaoudarene | Diagrammes UML (travail commun) | Réalisés |
+| Serine Chergui | Diagrammes UML (travail commun) | Réalisés |
 
 ## Non terminé et reporté
 
-[Ticket, raison, suite prévue]
+Le code (back-end, API, front-end, design) a été réalisé au sprint 2.
 
 ## Obstacles rencontrés
 
-| Obstacle | Conséquence | Solution |
-| --- | --- | --- |
-| | | |
+Aucun obstacle noté pendant ce sprint.
 
 ## Changement de Cap et Leçons Apprises
 
-- **Ce que nous avions prévu :** [ ]
-- **Ce que nous avons changé, et pourquoi :** [ ]
-- **Ce que nous referions :** [ ]
-- **Ce que nous ferons autrement :** [ ]
+- **Ce que nous avions prévu :** préparer la conception avant le développement.
+- **Ce que nous avons changé, et pourquoi :** ce sprint a été consacré uniquement aux diagrammes ; tout le développement est passé au sprint 2.
+- **Ce que nous referions :** utiliser les diagrammes comme plan avant de coder.
+- **Ce que nous ferons autrement :** commencer une partie du code plus tôt et vérifier que les diagrammes restent fidèles au code.
