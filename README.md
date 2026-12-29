@@ -1,30 +1,42 @@
 # EventCheck
 
-[![CI](https://github.com/VOTRE-COMPTE/eventcheck/actions/workflows/ci.yml/badge.svg)](https://github.com/VOTRE-COMPTE/eventcheck/actions/workflows/ci.yml)
+[![CI](https://github.com/linaa-ydrr/eventcheck/actions/workflows/ci.yml/badge.svg)](https://github.com/linaa-ydrr/eventcheck/actions/workflows/ci.yml)
 
 Billetterie et contrôle d'accès par QR code signé pour les clubs scientifiques et les associations.
 Les participants réservent un billet, l'organisateur le scanne à l'entrée avec son téléphone.
 
 Projet du cours **GL (Génie logiciel) 2025/2026**.
 
-| Équipe | GitHub |
-| --- | --- |
-| [MEMBRE 1] | |
-| [MEMBRE 2] | |
-| [MEMBRE 3] | |
+## Équipe et répartition des rôles
+
+| Membre | GitHub | Rôle principal |
+| --- | --- | --- |
+| Lina Iaoudarene | [linaa-ydrr](https://github.com/linaa-ydrr) | Design, frontend et déploiement |
+| Serine Chergui | [schergui-debug](https://github.com/schergui-debug) | Backend et base de données |
+
+| Tâche | Lina | Serine |
+| --- | --- | --- |
+| Design et interface responsive | ✔ | |
+| Frontend React | ✔ | |
+| Déploiement | ✔ | |
+| Backend et API REST | | ✔ |
+| Base de données (modèles, migrations, données de démonstration) | | ✔ |
+| Tests, UML, documentation, rapports de sprint, soutenance | ✔ | ✔ |
+
+Chaque Pull Request est relue et approuvée par l'autre membre avant la fusion.
 
 ## Liens
 
 | | Adresse |
 | --- | --- |
-| Application | `https://VOTRE-PROJET.vercel.app` |
-| API | `https://VOTRE-API.onrender.com` |
-| Documentation de l'API | `https://VOTRE-API.onrender.com/docs` |
-| Kanban public | `https://github.com/users/VOTRE-COMPTE/projects/1` |
-
-L'API gratuite s'endort après 15 minutes. La première page peut demander jusqu'à une minute.
+| Application | https://eventcheck-web.vercel.app |
+| API | https://eventcheck-api.vercel.app |
+| Documentation de l'API | https://eventcheck-api.vercel.app/docs |
+| Kanban public | https://github.com/users/linaa-ydrr/projects/1 |
 
 ## Comptes de démonstration
+
+Ces comptes sont créés par `python seed.py`.
 
 | Rôle | E-mail | Mot de passe |
 | --- | --- | --- |
